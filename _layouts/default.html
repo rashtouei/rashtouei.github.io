@@ -1,19 +1,61 @@
-<<<<<<< Updated upstream
-<!DOCTYPE html>
-<html lang="en">
-=======
 <!doctype html>
 <html lang="{{ page.lang | default: 'en' }}" dir="{% if page.lang == 'fa' %}rtl{% else %}ltr{% endif %}">
->>>>>>> Stashed changes
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.title }}</title>
-    <link rel="stylesheet" href="/assets/css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#172b3b">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}">
+  <link rel="alternate" hreflang="fa" href="{{ '/resume-fa/' | absolute_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:site_name" content="Mehdi Rashtouei">
+  <meta property="og:locale" content="{{ page.og_locale }}">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+  <script>
+    try { var preference = localStorage.getItem('resume-theme'); if (preference === 'dark' || preference === 'light') document.documentElement.dataset.theme = preference; } catch (e) {}
+  </script>
+  <script defer src="{{ '/assets/js/main.js' | relative_url }}"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ProfilePage","url":{{ page.url | absolute_url | jsonify }},"mainEntity":{"@type":"Person","name":"Mehdi Rashtouei","alternateName":"مهدی رشتوئی","jobTitle":"Industrial Automation & Control Systems Engineer","url":"https://rashtouei.github.io/","sameAs":["https://www.linkedin.com/in/mehdi-rashtouei-2a682b73/","https://github.com/rashtouei"]}}
+  </script>
 </head>
-<body class="{% if page.lang == 'fa' %}rtl-page{% else %}ltr-page{% endif %}">
-    <main>
-        {{ content }}
-    </main>
+<body>
+  <a class="skip" href="#main">{{ page.skip }}</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="{{ page.url | relative_url }}" aria-label="{{ page.brand }}">
+        <span class="monogram" aria-hidden="true">MR</span>
+        <span>{{ page.brand }}</span>
+      </a>
+      <nav class="navigation" aria-label="{{ page.nav_label }}">
+        <a href="#about">{{ page.nav_about }}</a>
+        <a href="#projects">{{ page.nav_projects }}</a>
+        <a href="#experience">{{ page.nav_experience }}</a>
+        <a href="#contact">{{ page.nav_contact }}</a>
+      </nav>
+      <div class="tools">
+        <a class="tool language" href="{{ page.other_url | relative_url }}" lang="{{ page.other_lang }}" hreflang="{{ page.other_lang }}">{{ page.other_label }}</a>
+        <button class="tool" type="button" id="theme-toggle" aria-label="{{ page.theme_label }}" data-light="{{ page.light_label }}" data-dark="{{ page.dark_label }}" hidden><span class="theme-mark" aria-hidden="true">◐</span><span id="theme-text">{{ page.theme_label }}</span></button>
+        <button class="tool print-control" type="button" id="print" hidden>{{ page.print_label }}</button>
+      </div>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    {{ content }}
+  </main>
+  <footer class="footer shell">
+    <span>© {{ site.time | date: '%Y' }} {{ page.brand }}</span>
+    <a href="#main">{{ page.top_label }}</a>
+  </footer>
 </body>
 </html>

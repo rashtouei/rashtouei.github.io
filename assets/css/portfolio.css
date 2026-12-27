@@ -1,20 +1,26 @@
 @font-face {
     font-family: 'Vazirmatn';
-    src: url('../fonts/Vazirmatn.woff2') format('woff2');
+    src: url('../fonts/Vazirmatn[wght].ttf') format('truetype');
     font-weight: 100 900;
     font-style: normal;
     font-display: swap;
 }
+
 :root{color-scheme:light;--bg:#f4f6f7;--surface:#fff;--ink:#172b3b;--muted:#526574;--line:#dce4e8;--accent:#17694f;--accent-bg:#e6f4ec;--hero:#172b3b;--hero-text:#eaf1f3;--hero-muted:#b8cbd1;--hero-accent:#a9e3cb;--ongoing:#80551b;--ongoing-bg:#fff0d9;--shadow:0 12px 35px #172b3b0b}
+
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#101b25;--surface:#182733;--ink:#e7edf0;--muted:#b0c1cb;--line:#344754;--accent:#9adabd;--accent-bg:#233e34;--hero:#213747;--hero-text:#eef5f7;--hero-muted:#c1d3da;--hero-accent:#a9e3cb;--ongoing:#f6d29a;--ongoing-bg:#493923;--shadow:none}}
+
 :root[data-theme=dark]{color-scheme:dark;--bg:#101b25;--surface:#182733;--ink:#e7edf0;--muted:#b0c1cb;--line:#344754;--accent:#9adabd;--accent-bg:#233e34;--hero:#213747;--hero-text:#eef5f7;--hero-muted:#c1d3da;--hero-accent:#a9e3cb;--ongoing:#f6d29a;--ongoing-bg:#493923;--shadow:none}
+
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:6rem}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+
 html[lang="fa"] body {
     font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
     line-height: 1.9;
 }
+
 a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration:underline}
 a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}

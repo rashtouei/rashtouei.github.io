@@ -1,5 +1,11 @@
-# Custom Jekyll Settings
-title: Mahdi Rashtouei Official CV
-description: Senior Electrical and Automation Engineer Portfolio
+title: Mehdi Rashtouei
+description: Industrial automation, control systems, industrial AI and digital transformation
+url: "https://rashtouei.github.io"
+baseurl: ""
+markdown: kramdown
 sass:
-  sass_dir: _sass
+  style: compressed
+exclude:
+  - README.md
+  - CHANGELOG.md
+  - VERSION
