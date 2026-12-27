@@ -18,7 +18,7 @@ A bilingual professional resume and engineering portfolio focused on industrial 
 - معرفی پروژه‌های منتخب و وضعیت اجرای آن‌ها
 - نمایش مهارت‌های تخصصی و خط زمانی سوابق حرفه‌ای
 - بهینه‌سازی برای موتورهای جست‌وجو (SEO)، Sitemap و فراداده‌های ساختاریافته
-- فونت فارسی Noto Sans Arabic به‌صورت محلی، بدون وابستگی به CDN
+- فونت فارسی Vazirmatn (وزیرمتن) به‌صورت محلی، بدون وابستگی به CDN
 - ساختار سبک مبتنی بر Jekyll و GitHub Pages، بدون نیاز به پایگاه داده
 
 ## ساختار فایل‌ها
